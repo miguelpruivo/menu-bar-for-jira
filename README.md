@@ -3,6 +3,8 @@
 A small macOS menu bar app that watches a Jira Cloud board and tells you about new tickets, new comments
 and status changes — filtered by ticket type, status and assignee.
 
+<p align="center"><img src="docs/screenshot.png" width="600" alt="Menu Bar for Jira menu showing recent activity and updated tickets (sample data)"></p>
+
 - Notifications for new tickets, comments from other people, and status changes
 - A menu with the latest activity and the most recently updated tickets (click one to open it)
 - Pick any of the board's ticket types, statuses and assignees

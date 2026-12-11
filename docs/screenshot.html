@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- Mock-up for the README (dummy data). Regenerate docs/screenshot.png with a headless Chromium browser:
+     "<browser>" --headless --hide-scrollbars --force-device-scale-factor=2 --window-size=600,566 --screenshot=docs/screenshot.png docs/screenshot.html -->
+<html><head><meta charset="utf-8"><style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 600px; height: 566px; font: 13px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+         background: linear-gradient(135deg, #5b7cfa 0%, #8f6ef0 45%, #e58fb6 100%); overflow: hidden; }
+  .bar { height: 26px; background: rgba(255,255,255,.55); backdrop-filter: blur(20px); display: flex; align-items: center;
+         justify-content: flex-end; gap: 18px; padding: 0 14px; color: #111; font-weight: 500; }
+  .bug { display: flex; align-items: center; gap: 3px; background: rgba(0,0,0,.12); border-radius: 5px; padding: 1px 7px; }
+  .bug img { width: 16px; height: 16px; object-fit: contain; }
+  .menu { position: absolute; top: 31px; right: 118px; width: 400px; padding: 5px; border-radius: 11px;
+          background: rgba(246,246,246,.94); backdrop-filter: blur(30px); border: .5px solid rgba(0,0,0,.18);
+          box-shadow: 0 12px 40px rgba(0,0,0,.30), 0 0 0 .5px rgba(255,255,255,.4) inset; }
+  .head { color: #8a8a8e; font-size: 11px; font-weight: 600; padding: 6px 10px 3px; }
+  .row { padding: 4px 10px; border-radius: 5px; line-height: 1.35; }
+  .row.sel { background: #3478f6; color: #fff; }
+  .row.sel .sub, .row.sel .s { color: rgba(255,255,255,.82) !important; }
+  .sub { color: #8a8a8e; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .new { color: #ff3b30; font-weight: 700; font-size: 11px; }
+  .dot { color: #ff3b30; }
+  .s { font-weight: 700; }
+  .blue { color: #0a7aff; } .orange { color: #ff9500; } .red { color: #ff3b30; } .green { color: #28cd41; }
+  .sep { height: 1px; background: rgba(0,0,0,.1); margin: 5px 10px; }
+  .item { display: flex; justify-content: space-between; padding: 3px 10px; border-radius: 5px; }
+  .key { color: #8a8a8e; }
+  .off { color: #a8a8ac; }
+</style></head><body>
+<div class="bar"><span class="bug"><img src="data:image/png;base64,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"> 3</span><span>Thu 11 Dec&nbsp;&nbsp;09:41</span></div>
+<div class="menu">
+  <div class="head">Recent activity</div>
+  <div class="row sel"><span class="dot">●</span> 🐞 New ticket: Bug ACME-142<div class="sub">2 min ago · Checkout button does nothing on Safari</div></div>
+  <div class="row"><span class="dot">●</span> 💬 ACME-137 · Jane Smith<div class="sub">5 min ago · Reproduced on staging, a fix is on the way.</div></div>
+  <div class="row"><span class="dot">●</span> 🔄 ACME-129 → <span class="s orange">In Progress</span><div class="sub">1 hr ago · Export to CSV drops the last row</div></div>
+  <div class="row">🔄 ACME-118 → <span class="s green">Done</span><div class="sub">3 hr ago · Push notifications arrive twice</div></div>
+  <div class="sep"></div>
+  <div class="head">Updated tickets</div>
+  <div class="row">ACME-142 · Bug · <span class="s blue">To Do</span><div class="sub">2 min ago · Checkout button does nothing on Safari</div></div>
+  <div class="row">ACME-137 · Bug · <span class="s red">Reopened</span><div class="sub">5 min ago · Login loops after a password reset</div><div class="new">● New comment from Jane Smith · 5 min ago</div></div>
+  <div class="row">ACME-129 · Story · <span class="s orange">In Progress</span><div class="sub">1 hr ago · Export to CSV drops the last row</div><div class="sub">💬 Last comment from John Doe (me) · 2 hr ago</div></div>
+  <div class="sep"></div>
+  <div class="item"><span>Refresh now</span><span class="key">⌘R</span></div>
+  <div class="item off"><span>Last check: 1 min ago</span></div>
+  <div class="item"><span>Open board</span></div>
+  <div class="item"><span>Settings…</span><span class="key">⌘,</span></div>
+  <div class="sep"></div>
+  <div class="item"><span>Quit Menu Bar for Jira</span><span class="key">⌘Q</span></div>
+</div>
+</body></html>
