@@ -1,0 +1,85 @@
+/* Menu Bar for Jira — Português (Brasil) */
+
+/* Menu */
+"menu.recent" = "Atividade recente";
+"menu.no_activity" = "Nenhuma atividade nova";
+"menu.updated" = "Tickets atualizados";
+"menu.nothing_24h" = "Nada nas últimas 24 horas";
+"menu.refresh" = "Atualizar agora";
+"menu.refreshing" = "Atualizando…";
+"menu.error_log" = "⚠️ %@ — abrir log";
+"menu.last_check" = "Última verificação: %@";
+"menu.open_board" = "Abrir board";
+"menu.settings" = "Ajustes…";
+"menu.quit" = "Sair do Menu Bar for Jira";
+"menu.new_comment" = "● Novo comentário de %1$@ · %2$@";
+"menu.last_comment" = "💬 Último comentário de %1$@ · %2$@";
+"menu.last_comment_tooltip" = "Último comentário (%@):";
+"menu.unread" = "Menu Bar for Jira — novidades não vistas";
+"time.now" = "agora";
+"person.me" = "%@ (eu)";
+
+/* Errors */
+"error.no_token" = "Sem token";
+"error.auth" = "Token inválido";
+"error.offline" = "Sem conexão";
+"error.http" = "Erro HTTP %@";
+"error.setup" = "Não configurado";
+"error.unknown" = "Erro";
+
+/* Settings */
+"settings.title" = "Ajustes do Menu Bar for Jira";
+"settings.site" = "Site do Jira";
+"settings.site_placeholder" = "sua-equipe.atlassian.net";
+"settings.email" = "E-mail";
+"settings.email_placeholder" = "seu e-mail da Atlassian";
+"settings.token" = "Token da API";
+"settings.token_placeholder" = "cole seu token da API";
+"settings.board" = "Board";
+"settings.board_placeholder" = "número ou link do board";
+"settings.connect" = "Conectar e carregar opções";
+"settings.create_token" = "Criar token…";
+"settings.notifications" = "Notificações";
+"settings.sound" = "Som";
+"settings.no_sound" = "Sem som";
+"settings.interval" = "Verificar a cada";
+"settings.minute" = "1 minuto";
+"settings.minutes" = "%@ minutos";
+"settings.hour" = "1 hora";
+"settings.icon" = "Ícone na barra de menus";
+"settings.types" = "Tipos de ticket";
+"settings.types_hint" = "Nenhum tipo marcado = todos os tipos.";
+"settings.types_connect" = "Conecte-se para carregar os tipos de ticket do board.";
+"settings.status" = "Status";
+"settings.status_hint" = "Nenhum status marcado = todos. Mudanças para um status marcado também avisam.";
+"settings.status_connect" = "Conecte-se para carregar os status do board.";
+"settings.assignee" = "Responsável";
+"settings.assignee_hint" = "Ninguém marcado = todos os tickets do board.";
+"settings.people_connect" = "Conecte-se para carregar as pessoas do board.";
+"settings.unassigned" = "Sem responsável";
+"settings.cancel" = "Cancelar";
+"settings.save" = "Salvar";
+"settings.token_saved" = "✓ Token salvo no Keychain";
+"settings.no_token" = "Nenhum token salvo para este e-mail";
+"settings.bad_token" = "⚠️ O token ou o e-mail tem caracteres inválidos";
+"settings.token_failed" = "⚠️ Não foi possível salvar o token";
+"settings.loading" = "Carregando o board…";
+"settings.connected" = "✓ %1$@ · board %2$@";
+"settings.save_failed" = "⚠️ Não foi possível salvar: %@";
+"settings.missing" = "⚠️ Preencha o site, o e-mail e o board";
+
+/* Menu bar icons */
+"icon.ladybug" = "Joaninha";
+"icon.ant" = "Formiga";
+"icon.ticket" = "Ingresso";
+"icon.bell" = "Sino";
+"icon.flag" = "Bandeira";
+"icon.tray" = "Bandeja";
+"icon.checklist" = "Lista de verificação";
+"icon.bolt" = "Raio";
+"icon.alert" = "Balão de fala";
+
+/* Notifications */
+"notify.new" = "Novo ticket: %1$@ %2$@";
+"notify.test_subtitle" = "Teste";
+"notify.test_message" = "Se você está vendo isto, as notificações funcionam.";

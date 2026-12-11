@@ -1,0 +1,85 @@
+/* Menu Bar for Jira — Español */
+
+/* Menu */
+"menu.recent" = "Actividad reciente";
+"menu.no_activity" = "No hay actividad nueva";
+"menu.updated" = "Tickets actualizados";
+"menu.nothing_24h" = "Nada en las últimas 24 horas";
+"menu.refresh" = "Actualizar ahora";
+"menu.refreshing" = "Actualizando…";
+"menu.error_log" = "⚠️ %@ — abrir registro";
+"menu.last_check" = "Última comprobación: %@";
+"menu.open_board" = "Abrir tablero";
+"menu.settings" = "Ajustes…";
+"menu.quit" = "Salir de Menu Bar for Jira";
+"menu.new_comment" = "● Nuevo comentario de %1$@ · %2$@";
+"menu.last_comment" = "💬 Último comentario de %1$@ · %2$@";
+"menu.last_comment_tooltip" = "Último comentario (%@):";
+"menu.unread" = "Menu Bar for Jira — novedades sin ver";
+"time.now" = "ahora";
+"person.me" = "%@ (yo)";
+
+/* Errors */
+"error.no_token" = "Sin token";
+"error.auth" = "Token no válido";
+"error.offline" = "Sin conexión";
+"error.http" = "Error HTTP %@";
+"error.setup" = "Sin configurar";
+"error.unknown" = "Error";
+
+/* Settings */
+"settings.title" = "Ajustes de Menu Bar for Jira";
+"settings.site" = "Sitio de Jira";
+"settings.site_placeholder" = "tu-equipo.atlassian.net";
+"settings.email" = "Correo";
+"settings.email_placeholder" = "tu correo de Atlassian";
+"settings.token" = "Token de API";
+"settings.token_placeholder" = "pega tu token de API";
+"settings.board" = "Tablero";
+"settings.board_placeholder" = "número o enlace del tablero";
+"settings.connect" = "Conectar y cargar opciones";
+"settings.create_token" = "Crear token…";
+"settings.notifications" = "Notificaciones";
+"settings.sound" = "Sonido";
+"settings.no_sound" = "Sin sonido";
+"settings.interval" = "Comprobar cada";
+"settings.minute" = "1 minuto";
+"settings.minutes" = "%@ minutos";
+"settings.hour" = "1 hora";
+"settings.icon" = "Icono de la barra de menús";
+"settings.types" = "Tipos de ticket";
+"settings.types_hint" = "Ningún tipo marcado = todos los tipos.";
+"settings.types_connect" = "Conéctate para cargar los tipos de ticket del tablero.";
+"settings.status" = "Estado";
+"settings.status_hint" = "Ningún estado marcado = todos. Los cambios a un estado marcado también avisan.";
+"settings.status_connect" = "Conéctate para cargar los estados del tablero.";
+"settings.assignee" = "Responsable";
+"settings.assignee_hint" = "Nadie marcado = todos los tickets del tablero.";
+"settings.people_connect" = "Conéctate para cargar las personas del tablero.";
+"settings.unassigned" = "Sin responsable";
+"settings.cancel" = "Cancelar";
+"settings.save" = "Guardar";
+"settings.token_saved" = "✓ Token guardado en el llavero";
+"settings.no_token" = "No hay token guardado para este correo";
+"settings.bad_token" = "⚠️ El token o el correo tienen caracteres no válidos";
+"settings.token_failed" = "⚠️ No se pudo guardar el token";
+"settings.loading" = "Cargando el tablero…";
+"settings.connected" = "✓ %1$@ · tablero %2$@";
+"settings.save_failed" = "⚠️ No se pudo guardar: %@";
+"settings.missing" = "⚠️ Rellena el sitio, el correo y el tablero";
+
+/* Menu bar icons */
+"icon.ladybug" = "Mariquita";
+"icon.ant" = "Hormiga";
+"icon.ticket" = "Entrada";
+"icon.bell" = "Campana";
+"icon.flag" = "Bandera";
+"icon.tray" = "Bandeja";
+"icon.checklist" = "Lista de comprobación";
+"icon.bolt" = "Rayo";
+"icon.alert" = "Bocadillo";
+
+/* Notifications */
+"notify.new" = "Nuevo ticket: %1$@ %2$@";
+"notify.test_subtitle" = "Prueba";
+"notify.test_message" = "Si ves esto, las notificaciones funcionan.";

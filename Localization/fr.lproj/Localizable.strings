@@ -1,0 +1,85 @@
+/* Menu Bar for Jira — Français */
+
+/* Menu */
+"menu.recent" = "Activité récente";
+"menu.no_activity" = "Aucune nouvelle activité";
+"menu.updated" = "Tickets mis à jour";
+"menu.nothing_24h" = "Rien ces dernières 24 heures";
+"menu.refresh" = "Actualiser maintenant";
+"menu.refreshing" = "Actualisation…";
+"menu.error_log" = "⚠️ %@ — ouvrir le journal";
+"menu.last_check" = "Dernière vérification : %@";
+"menu.open_board" = "Ouvrir le tableau";
+"menu.settings" = "Réglages…";
+"menu.quit" = "Quitter Menu Bar for Jira";
+"menu.new_comment" = "● Nouveau commentaire de %1$@ · %2$@";
+"menu.last_comment" = "💬 Dernier commentaire de %1$@ · %2$@";
+"menu.last_comment_tooltip" = "Dernier commentaire (%@) :";
+"menu.unread" = "Menu Bar for Jira — nouveautés non lues";
+"time.now" = "maintenant";
+"person.me" = "%@ (moi)";
+
+/* Errors */
+"error.no_token" = "Aucun jeton";
+"error.auth" = "Jeton non valide";
+"error.offline" = "Pas de réseau";
+"error.http" = "Erreur HTTP %@";
+"error.setup" = "Non configuré";
+"error.unknown" = "Erreur";
+
+/* Settings */
+"settings.title" = "Réglages de Menu Bar for Jira";
+"settings.site" = "Site Jira";
+"settings.site_placeholder" = "votre-equipe.atlassian.net";
+"settings.email" = "E-mail";
+"settings.email_placeholder" = "votre e-mail Atlassian";
+"settings.token" = "Jeton d’API";
+"settings.token_placeholder" = "collez votre jeton d’API";
+"settings.board" = "Tableau";
+"settings.board_placeholder" = "numéro ou lien du tableau";
+"settings.connect" = "Se connecter et charger les options";
+"settings.create_token" = "Créer un jeton…";
+"settings.notifications" = "Notifications";
+"settings.sound" = "Son";
+"settings.no_sound" = "Aucun son";
+"settings.interval" = "Vérification";
+"settings.minute" = "Toutes les minutes";
+"settings.minutes" = "Toutes les %@ minutes";
+"settings.hour" = "Toutes les heures";
+"settings.icon" = "Icône de la barre des menus";
+"settings.types" = "Types de ticket";
+"settings.types_hint" = "Aucun type coché = tous les types.";
+"settings.types_connect" = "Connectez-vous pour charger les types de ticket du tableau.";
+"settings.status" = "Statut";
+"settings.status_hint" = "Aucun statut coché = tous. Le passage à un statut coché alerte aussi.";
+"settings.status_connect" = "Connectez-vous pour charger les statuts du tableau.";
+"settings.assignee" = "Responsable";
+"settings.assignee_hint" = "Aucune personne cochée = tous les tickets du tableau.";
+"settings.people_connect" = "Connectez-vous pour charger les personnes du tableau.";
+"settings.unassigned" = "Non attribué";
+"settings.cancel" = "Annuler";
+"settings.save" = "Enregistrer";
+"settings.token_saved" = "✓ Jeton enregistré dans le trousseau";
+"settings.no_token" = "Aucun jeton enregistré pour cet e-mail";
+"settings.bad_token" = "⚠️ Le jeton ou l’e-mail contient des caractères non valides";
+"settings.token_failed" = "⚠️ Impossible d’enregistrer le jeton";
+"settings.loading" = "Chargement du tableau…";
+"settings.connected" = "✓ %1$@ · tableau %2$@";
+"settings.save_failed" = "⚠️ Impossible d’enregistrer : %@";
+"settings.missing" = "⚠️ Renseignez le site, l’e-mail et le tableau";
+
+/* Menu bar icons */
+"icon.ladybug" = "Coccinelle";
+"icon.ant" = "Fourmi";
+"icon.ticket" = "Billet";
+"icon.bell" = "Cloche";
+"icon.flag" = "Drapeau";
+"icon.tray" = "Bac";
+"icon.checklist" = "Liste de contrôle";
+"icon.bolt" = "Éclair";
+"icon.alert" = "Bulle";
+
+/* Notifications */
+"notify.new" = "Nouveau ticket : %1$@ %2$@";
+"notify.test_subtitle" = "Test";
+"notify.test_message" = "Si vous voyez ceci, les notifications fonctionnent.";

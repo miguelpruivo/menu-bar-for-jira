@@ -1,0 +1,85 @@
+/* Menu Bar for Jira — English. Every language must have the same keys (tests/test_mbfj.py checks). */
+
+/* Menu */
+"menu.recent" = "Recent activity";
+"menu.no_activity" = "No new activity";
+"menu.updated" = "Updated tickets";
+"menu.nothing_24h" = "Nothing in the last 24 hours";
+"menu.refresh" = "Refresh now";
+"menu.refreshing" = "Refreshing…";
+"menu.error_log" = "⚠️ %@ — open log";
+"menu.last_check" = "Last check: %@";
+"menu.open_board" = "Open board";
+"menu.settings" = "Settings…";
+"menu.quit" = "Quit Menu Bar for Jira";
+"menu.new_comment" = "● New comment from %1$@ · %2$@";
+"menu.last_comment" = "💬 Last comment from %1$@ · %2$@";
+"menu.last_comment_tooltip" = "Last comment (%@):";
+"menu.unread" = "Menu Bar for Jira — unread updates";
+"time.now" = "now";
+"person.me" = "%@ (me)";
+
+/* Errors */
+"error.no_token" = "No token";
+"error.auth" = "Invalid token";
+"error.offline" = "No network";
+"error.http" = "HTTP error %@";
+"error.setup" = "Not set up";
+"error.unknown" = "Error";
+
+/* Settings */
+"settings.title" = "Menu Bar for Jira Settings";
+"settings.site" = "Jira site";
+"settings.site_placeholder" = "your-team.atlassian.net";
+"settings.email" = "Email";
+"settings.email_placeholder" = "your Atlassian email";
+"settings.token" = "API token";
+"settings.token_placeholder" = "paste your API token";
+"settings.board" = "Board";
+"settings.board_placeholder" = "board number or link";
+"settings.connect" = "Connect and load options";
+"settings.create_token" = "Create token…";
+"settings.notifications" = "Notifications";
+"settings.sound" = "Sound";
+"settings.no_sound" = "No sound";
+"settings.interval" = "Check every";
+"settings.minute" = "1 minute";
+"settings.minutes" = "%@ minutes";
+"settings.hour" = "1 hour";
+"settings.icon" = "Menu bar icon";
+"settings.types" = "Ticket types";
+"settings.types_hint" = "No type checked = all types.";
+"settings.types_connect" = "Connect to load the board's ticket types.";
+"settings.status" = "Status";
+"settings.status_hint" = "No status checked = all. Moving into a checked status also alerts.";
+"settings.status_connect" = "Connect to load the board's statuses.";
+"settings.assignee" = "Assignee";
+"settings.assignee_hint" = "No one checked = every ticket on the board.";
+"settings.people_connect" = "Connect to load the board's people.";
+"settings.unassigned" = "Unassigned";
+"settings.cancel" = "Cancel";
+"settings.save" = "Save";
+"settings.token_saved" = "✓ Token saved in the Keychain";
+"settings.no_token" = "No token saved for this email";
+"settings.bad_token" = "⚠️ The token or email has invalid characters";
+"settings.token_failed" = "⚠️ Could not save the token";
+"settings.loading" = "Loading the board…";
+"settings.connected" = "✓ %1$@ · board %2$@";
+"settings.save_failed" = "⚠️ Could not save: %@";
+"settings.missing" = "⚠️ Fill in the site, email and board";
+
+/* Menu bar icons */
+"icon.ladybug" = "Ladybug";
+"icon.ant" = "Ant";
+"icon.ticket" = "Ticket";
+"icon.bell" = "Bell";
+"icon.flag" = "Flag";
+"icon.tray" = "Tray";
+"icon.checklist" = "Checklist";
+"icon.bolt" = "Lightning";
+"icon.alert" = "Speech bubble";
+
+/* Notifications (also read by mbfj.py) */
+"notify.new" = "New ticket: %1$@ %2$@";
+"notify.test_subtitle" = "Test";
+"notify.test_message" = "If you can see this, notifications work.";
