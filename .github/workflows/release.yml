@@ -1,0 +1,22 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: /usr/bin/python3 -m unittest discover tests
+      - name: Build
+        run: ZIP=1 VERSION="${GITHUB_REF_NAME#v}" ./build.sh "$RUNNER_TEMP"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/menu-bar-for-jira.zip --title "$GITHUB_REF_NAME" --generate-notes

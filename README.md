@@ -34,7 +34,7 @@ cd menu-bar-for-jira
 open ~/Applications/Menu\ Bar\ for\ Jira.app
 ```
 
-Or download `menu-bar-for-jira.zip` from the Releases page, unzip it and move `Menu Bar for Jira.app` to Applications.
+Or download `menu-bar-for-jira.zip` from [Releases](https://github.com/miguelpruivo/menu-bar-for-jira/releases), unzip it and move `Menu Bar for Jira.app` to Applications.
 The app is not notarized, so the first time right-click it → **Open** → **Open**
 (or System Settings → Privacy & Security → **Open Anyway**).
 
@@ -70,7 +70,7 @@ The app never calls Jira itself; all network and Keychain reads go through the s
 | `main.swift` | The menu bar app (AppKit, no Xcode project): status item, menu, Settings window, agent installer. |
 | `mbfj.py` | The engine: polls Jira, sends notifications, writes `state.json`. Standard library only; runs on Python 3.9. |
 | `Localization/<lang>.lproj/Localizable.strings` | Translations, read by both the app and the script. |
-| `build.sh` | Compiles a universal binary with `swiftc`, assembles the `.app`, ad-hoc signs it. |
+| `build.sh` | Compiles a universal binary with `swiftc`, assembles the `.app`, ad-hoc signs it. Pushing a `v*` tag runs it in CI and publishes the zip as a release. |
 | `tests/` | Python tests: `/usr/bin/python3 -m unittest discover tests` |
 
 ### Script flags

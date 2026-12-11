@@ -7,7 +7,7 @@ set -e
 cd "$(dirname "$0")"
 
 BUNDLE_ID="io.github.miguelpruivo.mbfj"
-VERSION="1.0.0"
+VERSION="${VERSION:-1.0.0}"
 MIN_MACOS="14.0"
 ARCHS="${ARCHS:-arm64 x86_64}"
 APP="${1:-$HOME/Applications}/Menu Bar for Jira.app"
